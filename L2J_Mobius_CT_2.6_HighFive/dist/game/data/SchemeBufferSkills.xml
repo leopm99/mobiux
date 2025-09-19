@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="xsd/SchemeBufferSkills.xsd">
+	<category type="Prophet">
+		<buff id="1352" level="1" price="0" desc="Increases resistance to attributes." /> <!-- Elemental Protection -->
+		<buff id="1035" level="4" price="0" desc="Increases resistance to mental attacks." /> <!-- Mental Shield -->
+		<buff id="1078" level="6" price="0" desc="Increases magic concentration." /> <!-- Concentration -->
+		<buff id="1392" level="3" premiumLevel="130" price="0" desc="Increases resistance to divine by 30"/> <!-- Holy Resistance -->
+		<buff id="1393" level="3" premiumLevel="130" price="0" desc="Increases resistance to dark by 30"/> <!-- Unholy Resistance -->
+		<buff id="1182" level="3" premiumLevel="330" price="0" desc="Increases resistance to water by 20"/> <!-- Resist Aqua -->
+		<buff id="1189" level="3" premiumLevel="330" price="0" desc="Increases resistance to wind by 20"/> <!-- Resist Wind -->
+		<buff id="1191" level="3" premiumLevel="330" price="0" desc="Increases resistance to fire by 20"/> <!-- Resist Fire -->
+		<buff id="1548" level="3" premiumLevel="330" price="0" desc="Increases resistance to earth by 30"/> <!-- Earth Resistance -->
+		<buff id="1033" level="3" premiumLevel="330" price="0" desc="Increases resist to poison by 50%." /> <!-- Resist Poison -->
+		<buff id="1032" level="3" price="0" desc="Increases resist to Bleed 50%." /> <!-- Invigor -->
+		<buff id="1036" level="2" price="0" desc="Increases M. Def." /> <!-- Magic Barrier -->
+		<buff id="1040" level="3" price="0" desc="Increases P. Def." /> <!-- Shield -->
+		<buff id="1045" level="6" price="0" desc="Increases maximum HP." /> <!-- Blessed Body -->
+		<buff id="1048" level="6" price="0" desc="Increases maximum MP." /> <!-- Blessed Soul -->
+		<buff id="1059" level="3" price="0" desc="Increases M. Atk." /> <!-- Empower -->
+		<buff id="1062" level="2" price="0" desc="Reduces def. and increase atk. power." /> <!-- Berserker Spirit -->
+		<buff id="1068" level="3" price="0" desc="Increases P. Atk." /> <!-- Might -->
+		<buff id="1077" level="3" price="0" desc="Increases critical attack rate." /> <!-- Focus -->		
+		<buff id="1085" level="3" price="0" desc="Increases Casting Spd." /> <!-- Acumen -->
+		<buff id="1086" level="2" price="0" desc="Increases Atk. Spd." /> <!-- Haste -->		
+		<buff id="1204" level="2" price="0" desc="Increases Speed." /> <!-- Wind Walk -->
+		<buff id="1240" level="3" price="0" desc="Increases Accuracy." /> <!-- Guidance -->
+		<buff id="1242" level="3" price="0" desc="Increases critical attack." /> <!-- Death Whisper -->
+		<buff id="1542" level="1" price="0" desc="Increases P. Def. against criticals"/> <!-- CounterCritical -->
+		<buff id="1243" level="6" price="0" desc="Increases shield defense rate." /> <!-- Blessed Shield -->										
+		<buff id="1388" level="3" price="0" desc="Increases P. Atk." /> <!-- Greater Might -->
+		<buff id="1389" level="3" price="0" desc="Increases P. Def." /> <!-- Greater Shield -->
+		<buff id="1501" level="1" price="0" desc="Increases Max HP and MP by 35%." /> <!-- Improved Condition -->
+		<buff id="1499" level="1" price="0" desc="Increases P. Att. and P.Def. by 15%." /> <!-- Improved Combat -->
+		<buff id="1356" level="1" premiumLevel="315" price="0" desc="Increases fighter abilities." /> <!-- Prophecy of Fire -->
+	</category>
+	<category type="Songs">
+		<buff id="264" level="1" price="0" desc="Increases P. Def." /> <!-- Song of Earth -->
+		<buff id="265" level="1" price="0" desc="Increases HP regeneration." /> <!-- Song of Life -->
+		<buff id="266" level="1" price="0" desc="Increases Evasion." /> <!-- Song of Water -->
+		<buff id="267" level="1" price="0" desc="Increases M. Def." /> <!-- Song of Warding -->
+		<buff id="268" level="1" price="0" desc="Increases movement." /> <!-- Song of Wind -->
+		<buff id="269" level="1" price="0" desc="Increases critical rate." /> <!-- Song of Hunter -->
+		<buff id="270" level="1" price="0" desc="Increases resistance to dark magic." /> <!-- Song of Invocation -->
+		<buff id="304" level="1" price="0" desc="Increases maximum HP." /> <!-- Song of Vitality -->
+		<buff id="305" level="1" price="0" desc="Reflects damage received." /> <!-- Song of Vengeance -->
+		<buff id="306" level="1" price="0" desc="Increases resistance to fire." /> <!-- Song of Flame Guard -->
+		<buff id="308" level="1" price="0" desc="Increases resistance to wind." /> <!-- Song of Storm Guard -->
+		<buff id="349" level="1" price="0" desc="Decreases re-use time." /> <!-- Song of Renewal -->
+		<buff id="363" level="1" price="0" desc="Increases MP regeneration rate." /> <!-- Song of Meditation -->
+		<buff id="364" level="1" price="0" desc="Decreases re-use time of physical skills." /> <!-- Song of Champion -->
+		<buff id="914" level="1" price="0" desc="Resistance to de-buff attacks by 80%"/> <!-- Song of Purification -->
+	</category>
+	<category type="Dances">
+		<buff id="271" level="1" price="0" desc="Increases P. Atk." /> <!-- Dance of the Warrior -->
+		<buff id="272" level="1" price="0" desc="Increases Accuracy." /> <!-- Dance of Inspiration -->
+		<buff id="273" level="1" price="0" desc="Increases M. Atk." /> <!-- Dance of the Mystic -->
+		<buff id="274" level="1" price="0" desc="Increases critical damage." /> <!-- Dance of Fire -->
+		<buff id="275" level="1" price="0" desc="Increases attack speed." /> <!-- Dance of Fury -->
+		<buff id="276" level="1" price="0" desc="Increases Casting Spd." /> <!-- Dance of Concentration -->
+		<buff id="277" level="1" price="0" desc="Sacred power to physical attack." /> <!-- Dance of Light -->
+		<buff id="307" level="1" price="0" desc="Increases water resistance." /> <!-- Dance of Aqua Guard -->
+		<buff id="309" level="1" price="0" desc="Increases earth resistance." /> <!-- Dance of Earth Guard -->
+		<buff id="310" level="1" price="0" desc="Restores HP by inflicted damage." /> <!-- Dance of the Vampire -->
+		<buff id="311" level="1" price="0" desc="Increases resistance to terrain damage." /> <!-- Dance of Protection -->
+		<buff id="365" level="1" price="0" desc="Increases rate of magic crit. damage." /> <!-- Siren's Dance -->
+		<buff id="366" level="1" price="0" desc="Prevents from being attacked"/> <!-- Dance of Shadows -->
+		<buff id="530" level="1" price="0" desc="Increases resist to dark/divine by 30"/> <!-- Dance of Alignment -->
+		<buff id="915" level="1" price="0" desc="A powerfull spirit acts"/> <!-- Dance of Berserker -->
+	</category>	
+	<category type="Elder">		
+		<buff id="1353" level="1" price="0" desc="Increases resistance to dark attack." /> <!-- Divine Protection -->
+		<buff id="1354" level="1" price="0" desc="Increases resistance to de-buff attack." /> <!-- Arcane Protection -->
+		<buff id="1355" level="1" premiumLevel="315" price="0" desc="Increases mage abilities." /> <!-- Prophecy of Water -->		
+		<buff id="1357" level="1" premiumLevel="315" price="0" desc="Increases dagger abilities." /> <!-- Prophecy of Wind -->
+		<buff id="1397" level="3" price="0" desc="Decreases MP consumption rate." /> <!-- Clarity -->
+		<buff id="1259" level="4" premiumLevel="330" price="0" desc="Increases resistance to stun attack." /> <!-- Resist Shock -->
+		<buff id="1303" level="2" price="0" desc="Increases magic dmg rate by 2." /> <!-- Wild Magic -->
+		<buff id="1087" level="3" price="0" desc="Increases Evasion." /> <!-- Agility -->
+		<buff id="1460" level="1" price="0" desc="Increases recharge power by 85." /> <!-- Mana Gain -->
+		<buff id="1268" level="4" price="0" desc="Restores HP using inflicted damage." /> <!-- Vampiric Rage -->
+		<buff id="1304" level="3" price="0" desc="Increases shield defense power." /> <!-- Advanced Block -->
+		<buff id="1500" level="1" price="0" desc="Increases M. Att. and M. Def." /> <!-- Improve Magic -->
+		<buff id="1502" level="1" price="0" desc="Increases critical rate and dmg." /> <!-- Improve Critical Attack -->
+		<buff id="1504" level="1" price="0" desc="Increases speed and evasion." /> <!-- Improve Movement -->
+		<buff id="1503" level="1" price="0" desc="Increases shield defence rate and power." /> <!-- Improve Shield Defense -->
+	</category>
+	<category type="Misc">		
+		<buff id="825" level="1" price="0" desc="Increases P. Atk. and critical rate"/> <!-- Sharp Edge -->
+		<buff id="826" level="1" price="0" desc="Increases P. Atk. and shock weight"/> <!-- Spike -->
+		<buff id="827" level="1" price="0" desc="Increases P. Atk. and shoot range"/> <!-- Restring -->
+		<buff id="828" level="1" price="0" desc="Increases P. Def. by 10%"/> <!-- Case Harden -->
+		<buff id="829" level="1" price="0" desc="Increases P. Def. and evasion"/> <!-- Hard Taning -->
+		<buff id="830" level="1" price="0" desc="Increases P. Def. and MP recov.rate"/> <!-- Embroider -->
+		<buff id="834" level="1" price="0" desc="Increases max HP by 10%"/> <!-- Blood Pact -->
+		<buff id="4699" level="13" price="0" desc="Increases crit. rate and power"/> <!-- Blessing of Queen -->
+		<buff id="4700" level="13" price="0" desc="Increases P. Atk. and accuracy"/> <!-- Gift of Queen -->
+		<buff id="4702" level="13" price="0" desc="Increases MP regeneration"/> <!-- Blessing of Seraphim -->
+		<buff id="4703" level="13" price="0" desc="Reduces magic skill recovery time"/> <!-- Gift of Seraphim -->
+		<buff id="1307" level="3" price="0" desc="Increases HP Recovery magic by 12%"/> <!-- Prayer -->
+		<buff id="1311" level="6" price="0" desc="Increases Max Hp by 35%"/> <!-- Body of Avatar -->
+		<buff id="1232" level="3" premiumLevel="330" price="0" desc="Transfer 20% of receive damage"/> <!-- Blazing Skin -->
+		<buff id="1238" level="3" premiumLevel="330" price="0" desc="Transfer 20% of receive damage"/> <!-- Freezing Skin -->
+		<buff id="982" level="3" price="0" desc="Increases P. Atk. and Atk. Spd by 5%"/> <!-- Combat Aura -->
+		<buff id="6429" level="1" price="0" desc="Bow/Crossbow attack power increase by 15%"/> <!-- Cozy Mucus -->
+		<buff id="1323"	level="1" price="0" desc="The blessing of noblesse"/> <!-- Noblesse Blessing -->
+	</category>
+	<category type="Warcryer">
+		<buff id="1549" level="1" price="0" desc="Increases Attribute Resistance by 20." /> <!-- Chant of Elements -->
+		<buff id="1362" level="1" price="0" desc="Resist to cancel/de-buffs by 20/30." /> <!-- Chant of Spirit -->
+		<buff id="1461" level="1" price="0" desc="Decreases critical dmg received." /> <!-- Chant of Protection -->
+		<buff id="1284" level="3" price="0" desc="Transfer 20% received damage"/> <!-- Chant of Revenge -->
+		<buff id="1002" level="3" price="0" desc="Increases Cast. Spd 30%"/> <!-- Flame Chant -->
+		<buff id="1006" level="3" price="0" desc="Increases M. Def. by 30%"/> <!-- Chant of Fire -->
+		<buff id="1007" level="3" price="0" desc="Increases P. Attack by 15%"/> <!-- Chant of Battle -->
+		<buff id="1009" level="3" price="0" desc="Increases P. Def. by 15%"/> <!-- Chant of Shielding -->
+		<buff id="1251" level="2" price="0" desc="Increases Atk. Spd. by 33%"/> <!-- Chant of Fury -->
+		<buff id="1252" level="3" price="0" desc="Increases evasion by 4"/> <!-- Chant of Evasion -->
+		<buff id="1253" level="3" price="0" desc="Increases critical power by 35%"/> <!-- Chant of Rage -->		
+		<buff id="1308" level="3" price="0" desc="Increases critical rate by 30%"/> <!-- Chant of Predator -->
+		<buff id="1309" level="3" price="0" desc="Increases evasion by 4"/> <!-- Chant of Eagle -->
+		<buff id="1310" level="4" price="0" desc="Drain 9% enemy HP by hit"/> <!-- Chant of Vampire -->
+		<buff id="1390" level="1" price="0" desc="Increases P. Atk." /> <!-- War Chant -->
+		<buff id="1391" level="1" price="0" desc="Increases P. Def." /> <!-- Earth Chant -->		
+		<buff id="1363" level="1" premiumLevel="315" price="0" desc="Increases combat abilities." /> <!-- Chant of Victory -->
+		<buff id="1413" level="1" price="0" desc="Increases mage abilities." /> <!-- Magnus' Chant -->		
+		<buff id="1562" level="2" price="0" desc="A powerful spirit acts." /> <!-- Chant of Berserker -->
+		<buff id="1535" level="1" price="0" desc="Increases Speed and Evasion." /> <!-- Chant of Movement -->
+		<buff id="1517" level="1" price="0" desc="Increases P. Att. and P. Def. by 15%." /> <!-- Chant of Combat -->
+		<buff id="1518" level="1" price="0" desc="Increases Critical Rate and Damage." /> <!-- Chant of Critical Attack -->
+		<buff id="1519" level="1" price="0" desc="Increases Atk.Spd 33% and drain 9%." /> <!-- Chant of Blood Awekening -->		
+	</category>
+	<category type="Overlord">
+		<buff id="1003" level="3" price="0" desc="Increases P. Atk. by 15%"/> <!-- Pa'agrian Gift -->
+		<buff id="1004" level="3" price="0" desc="Increases Cast. Spd. by 30%"/> <!-- The Wisdom of Pa'agrio -->
+		<buff id="1005" level="3" price="0" desc="Increases P. Def. by 15%"/> <!-- Blessings of Pa'agrio -->
+		<buff id="1008" level="3" price="0" desc="Increases M. Def. by 30%"/> <!-- The Glory of Pa'agrio -->
+		<buff id="1249" level="3" price="0" desc="Increases accuracy by 4"/> <!-- The Vision of Pa'agrio -->
+		<buff id="1250" level="3" price="0" desc="Increases shield def. rate by 50%"/> <!-- Shield of Pa'agrio -->
+		<buff id="1260" level="3" price="0" desc="Increases evasion by 4"/> <!-- The Tact of Pa'agrio -->
+		<buff id="1261" level="2" price="0" desc="A powerful spirit acts"/> <!-- Rage of Pa'agrio -->
+		<buff id="1282" level="2" price="0" desc="Increases movement speed by 20"/> <!-- Pa'agrian Haste -->
+		<buff id="1364" level="1" price="0" desc="Increases accuracy by 4"/> <!-- Eye of Pa'agrio -->
+		<buff id="1365" level="1" price="0" desc="Increases M. Atk. by 75%"/> <!-- Soul of Pa'agrio -->
+		<buff id="1415" level="1" price="0" desc="Increases resist to cancel by 30%"/> <!-- Pa'agrio's Emblem -->
+		<buff id="1416" level="1" premiumLevel="115" price="0" desc="Increases Max CP by 800"/> <!-- Pa'agrio's Fist -->
+		<buff id="1414" level="1" price="0" desc="A powerful spirit acts"/> <!-- Victory of Pa'agrio -->
+		<buff id="1536" level="1" price="0" desc="Increases P. Att. and P. Def. by 15%"/> <!-- Combat of Pa'agrio -->
+		<buff id="1537" level="1" price="0" desc="Increases Critical Rate and Damage"/> <!-- Critical of Pa'agrio -->
+		<buff id="1538" level="1" price="0" desc="Increases Max HP and MP by 35%"/> <!-- Condition of Pa'agrio -->
+	</category>
+</list>
